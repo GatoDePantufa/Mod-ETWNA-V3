@@ -1,0 +1,13 @@
+Everything that was not added (ETWNA) V19 - Minecraft 26.4.1 + Fabric
+
+1. Tenha o JDK 25 instalado.
+2. Extraia o zip e de dois cliques em COMPILAR V19.bat
+3. O mod aparece em build\libs\etwna-V19.jar
+4. Coloque na pasta mods (com o Fabric API) e APAGUE os esmeralda-V*.jar antigos.
+
+SEM COMPILAR NO PC (pelo GitHub)
+1. Crie uma conta em https://github.com e um repositorio novo.
+2. No repositorio: "uploading an existing file" e arraste TUDO que esta dentro desta pasta
+   (inclusive a pasta .github). Clique em "Commit changes".
+3. Abra a aba Actions, clique na execucao e espere o sinal verde.
+4. No fim da pagina, em Artifacts, baixe etwna-V19 (o .jar vem dentro do zip).
