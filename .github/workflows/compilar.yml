@@ -9,8 +9,13 @@ jobs:
         with:
           distribution: temurin
           java-version: 25
-      - run: bash gradlew build
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.8.0'
+      - run: unzip -o "$(ls ETWNA-V*.zip | sort -V | tail -1)" -d projeto
+      - run: gradle build
+        working-directory: projeto
       - uses: actions/upload-artifact@v4
         with:
           name: etwna
-          path: build/libs/*.jar
+          path: projeto/build/libs/*.jar
